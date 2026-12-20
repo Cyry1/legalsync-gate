@@ -1,0 +1,20 @@
+{
+  "name": "legalsync-gate",
+  "displayName": "LegalSync Purchase Gate",
+  "version": "0.3.0",
+  "description": "Checks what an AI agent is about to buy against the customer's own words before any payment. Saves the mandate when the customer says what they want, then returns fits, does not fit, or cannot be determined for the chosen offer.",
+  "author": {
+    "name": "LegalSync sp. z o.o.",
+    "url": "https://www.legalsync.online"
+  },
+  "license": "MIT",
+  "homepage": "https://www.legalsync.online/docs.html",
+  "keywords": [
+    "payments",
+    "agentic-commerce",
+    "mandate",
+    "purchase-check",
+    "ai-agents"
+  ],
+  "privacyPolicyUrl": "https://www.legalsync.online/privacy.html"
+}
