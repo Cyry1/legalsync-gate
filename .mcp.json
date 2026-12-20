@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "legalsync-gate": {
+      "type": "http",
+      "url": "https://vjrg4p7e3q7ndxjedcphiqspki0qsnmf.lambda-url.eu-north-1.on.aws/"
+    }
+  }
+}
